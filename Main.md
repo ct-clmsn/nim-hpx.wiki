@@ -1,5 +1,3 @@
-Welcome to the nim-hpx wiki!
-
 # Why?
 
 Nim-HPX provides Nim users the parallel and distributed computing functionality found in STE||AR HPX. Nim developers using this library can access the following functionality: run functions asynchronously, exercise parallel algorithms, create distributed vectors and coarrays, run blocks of code/functions/programs in SPMD (single-program many data), utilize futures, create chains of futures, create trees of asynchronous function calls (dataflow/await), and asynchronous remote method execution.

@@ -45,7 +45,7 @@ A collection of C++ software libraries that have been vetted by several people i
 
 A performance monitoring and measurement library for asynchronous, many-task, runtime systems (AMR/AMT). It provides AMR/AMT the ability to adapt performance during execution.
 
-## [STE||AR HPX](https://github.com/STEllAR-GROUP/hpx)
+### [STE||AR HPX](https://github.com/STEllAR-GROUP/hpx)
 
 An asynchronous, many-task, runtime system.
 

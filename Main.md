@@ -2,7 +2,7 @@
 
 Nim-HPX provides Nim users the parallel and distributed computing functionality found in STE||AR HPX. Nim developers using this library get the following tools: asynchronous function support (local/remote), parallel algorithms, distributed vectors and coarray support, block-level SPMD (single-program many data) support, futures/promises, await/dataflow, and asynchronous method execution (local/remote).
 
-## How?
+# How?
 
 Nim-HPX requires the following dependencies:
 
@@ -49,7 +49,7 @@ A performance monitoring and measurement library for asynchronous, many-task, ru
 
 An asynchronous, many-task, runtime system.
 
-* What?
+# What?
 
 Nim-HPX provides the current API (work-in-progress):
 

@@ -15,7 +15,7 @@ Nim-HPX requires the following dependencies:
 * APEX
 * STE||AR HPX
 
-It's recommended that everything but HPEX and STE||AR HPX be installed using your GNU/Linux distributions package manager. Here's a quick explanation of each dependency and what it offers.
+It's recommended that everything but APEX and STE||AR HPX be installed using your GNU/Linux distributions package manager. Here's a quick explanation of each dependency and what it offers.
 
 ### pkg-config
 
